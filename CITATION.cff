@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the dataset."
+title: "ALIGN-confound-aware-evaluation: code and results for 'Does Affective–Physiological Incongruity Add Value? A Confound-Aware Evaluation of Multimodal Testimonial Video Analytics'"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+- family-names: "Rahayu"
+  given-names: "Yeni Dwi"
+  affiliation: "Universitas Muhammadiyah Jember"
+  email: "yenidwirahayu@unmuhjember.ac.id"
+  orcid: "https://orcid.org/0000-0002-2760-9444"
+repository-code: "https://github.com/yenidwirahayu/ALIGN-confound-aware-evaluation"
+references:
+- type: dataset
+  title: "Indonesian deception detection dataset of video-based testimonial with personality assessment across six ethnic groups"
+  doi: "10.5281/zenodo.24387696"

@@ -1,0 +1,100 @@
+{
+  "run_id": "NB02_ALIGN_v20_20261214T032126Z",
+  "created_at_utc": "2026-12-14T03:21:28.753046+00:00",
+  "sources": {
+    "NB00": "<ALIGN_ROOT>\\outputs\\NB00\\latest",
+    "NB01": "<ALIGN_ROOT>\\outputs\\NB01\\latest",
+    "NB01e": "<ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z",
+    "NB01f": "<ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z"
+  },
+  "tables": [
+    "T1_duration_by_question",
+    "T2_rppg_reliability_tiers",
+    "T2b_rppg_failure_reasons",
+    "T3_duration_proxy_audit",
+    "T4_stream_auc_and_incremental",
+    "T5_fusion_and_align_comparisons",
+    "T6_pairwise_accuracy",
+    "T6b_pairwise_by_question",
+    "T7_loqo_question_content",
+    "S1_track1a_best_per_feature_set",
+    "S2_nested_primary_comparison",
+    "S3_sensitivity_fixed_vs_tuned",
+    "S4_sensitivity_fusion_tuned",
+    "S5_chosen_hyperparameters",
+    "S6_sensitivity_pairwise_tuned",
+    "S7_fairness_disparity",
+    "S8_subgroup_audit",
+    "T0_claim_check"
+  ],
+  "text_blocks": [
+    "01_methods_evaluation_protocol",
+    "02_results_main",
+    "03_limitations",
+    "04_contributions",
+    "05_abstract_draft",
+    "06_table_captions"
+  ],
+  "claim_check": [
+    {
+      "claim": "ALIGN incongruity (R, I) adds value over stacking",
+      "evidence": "\u0394AUC = -0.003 (95% CI [-0.005, -0.000])",
+      "verdict": "NOT SUPPORTED"
+    },
+    {
+      "claim": "rPPG proxy adds value over external streams",
+      "evidence": "\u0394AUC = 0.000 (95% CI [-0.003, 0.003])",
+      "verdict": "NOT SUPPORTED"
+    },
+    {
+      "claim": "rPPG proxy adds value over duration",
+      "evidence": "\u0394AUC = 0.002 (95% CI [-0.003, 0.008])",
+      "verdict": "NOT SUPPORTED"
+    },
+    {
+      "claim": "Linguistic rate adds value over duration",
+      "evidence": "\u0394AUC = 0.091 (95% CI [0.067, 0.114])",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "Acoustic stream adds value over duration",
+      "evidence": "\u0394AUC = 0.024 (95% CI [0.003, 0.045])",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "Stacking discriminates within duration-matched pairs (<=2 s)",
+      "evidence": "0.672 (95% CI [0.61, 0.73])",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "R_ALIGN discriminates within duration-matched pairs (<=2 s)",
+      "evidence": "0.523 (95% CI [0.46, 0.58])",
+      "verdict": "NOT SUPPORTED"
+    },
+    {
+      "claim": "ALIGN adds value over stacking under nested tuning (NB01f)",
+      "evidence": "\u0394AUC = 0.004 (95% CI [-0.001, 0.009])",
+      "verdict": "NOT SUPPORTED"
+    }
+  ],
+  "read_log": [
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\ALIGN_master_features_patched.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB00\\latest\\rPPG_quality_report.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\NB01_benchmark_summary.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\NB01_nested_primary_comparison.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\NB01_paired_significance_tests.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\NB01_subgroup_fairness_audit.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\latest\\NB01_fairness_disparity_summary.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z\\NB01e_stream_auc.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z\\NB01e_incremental_over_duration.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z\\NB01e_fusion_comparisons.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z\\NB01e_loqo_question_content.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01e_ALIGN_ConfoundControlled_20261214T024933Z\\NB01e_pairwise_accuracy.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z\\NB01f_base_fixed_vs_tuned.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z\\NB01f_incremental_over_duration_tuned.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z\\NB01f_fusion_comparisons_tuned.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z\\NB01f_pairwise_accuracy_tuned.csv",
+    "read  <ALIGN_ROOT>\\outputs\\NB01\\runs\\NB01f_ALIGN_NestedSensitivity_20261214T025053Z\\NB01f_chosen_hyperparameters.csv"
+  ],
+  "rule": "NB02 performs no model training; all estimates come from frozen NB01/NB01e/NB01f outputs."
+}

@@ -1,0 +1,9 @@
+claim,evidence,verdict
+"ALIGN incongruity (R, I) adds value over stacking","ΔAUC = -0.003 (95% CI [-0.005, -0.000])",NOT SUPPORTED
+rPPG proxy adds value over external streams,"ΔAUC = 0.000 (95% CI [-0.003, 0.003])",NOT SUPPORTED
+rPPG proxy adds value over duration,"ΔAUC = 0.002 (95% CI [-0.003, 0.008])",NOT SUPPORTED
+Linguistic rate adds value over duration,"ΔAUC = 0.091 (95% CI [0.067, 0.114])",SUPPORTED
+Acoustic stream adds value over duration,"ΔAUC = 0.024 (95% CI [0.003, 0.045])",SUPPORTED
+Stacking discriminates within duration-matched pairs (<=2 s),"0.672 (95% CI [0.61, 0.73])",SUPPORTED
+R_ALIGN discriminates within duration-matched pairs (<=2 s),"0.523 (95% CI [0.46, 0.58])",NOT SUPPORTED
+ALIGN adds value over stacking under nested tuning (NB01f),"ΔAUC = 0.004 (95% CI [-0.001, 0.009])",NOT SUPPORTED

@@ -1,0 +1,6 @@
+reliability_tier,Deceptive,Truthful,Total
+high,46,72,118
+moderate,81,111,192
+limited,245,300,545
+very_limited,377,280,657
+failed,35,21,56

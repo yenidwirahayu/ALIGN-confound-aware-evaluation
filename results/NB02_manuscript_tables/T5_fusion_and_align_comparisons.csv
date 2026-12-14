@@ -1,0 +1,12 @@
+source,model_a,model_b,auc,auc_lo,auc_hi,delta,delta_lo,delta_hi,p_two_sided
+NB01e cross-fitted (clean streams),"ALIGN (+P_ext,R,I)",Stacking,0.6687,0.6428,0.693,-0.0028,-0.0053,-0.0004,0.024
+NB01e cross-fitted (clean streams),ALIGN + dur,Stacking + dur,0.6697,0.642,0.6958,-0.0026,-0.0051,-0.0002,0.026
+NB01e cross-fitted (clean streams),Stacking,External only (no physio),0.6714,0.6454,0.6974,0.0003,-0.0026,0.0029,0.868
+NB01e cross-fitted (clean streams),Stacking + dur,External only + dur,0.6722,0.6459,0.6966,-0.0001,-0.0024,0.0021,0.978
+NB01e cross-fitted (clean streams),External only + dur,Duration only,0.6723,0.6458,0.6983,0.0864,0.0604,0.1126,0.0
+NB01e cross-fitted (clean streams),Stacking + dur,Duration only,0.6722,0.6469,0.6971,0.0864,0.0624,0.1118,0.0
+NB01 nested (v4.5 streams),Nested_ALIGN_Fusion_HistGB,Nested_Stacking_Without_ALIGN_HistGB,0.6663092851936693,,,-0.0002359043107037,-0.0013975296751351,0.0008916776213037,0.652
+NB01 nested (v4.5 streams),Nested_ALIGN_Fusion_HistGB,Nested_ALIGN_Without_R_and_I_HistGB,0.6663092851936693,,,-0.0002456658683881,-0.0013912253357977,0.0008985107116826,0.648
+NB01 nested (v4.5 streams),Nested_ALIGN_Fusion_HistGB,Nested_Early_Multimodal_HistGB,0.6663092851936693,,,0.0356475817367764,0.009820127030404,0.0607684623594334,0.004
+NB01 nested (v4.5 streams),Nested_ALIGN_WithoutText_NonSem_HistGB,Nested_Early_NonSemantic_HistGB,0.5863670085381092,,,0.0076367919616826,-0.0172994732012702,0.0313814149703248,0.556
+NB01 nested (v4.5 streams),Nested_ALIGN_Fusion_HistGB,Nested_Early_NonSemantic_HistGB,0.6663092851936693,,,0.0875790686172427,0.0578999066144314,0.116776457075177,0.0009990009990009

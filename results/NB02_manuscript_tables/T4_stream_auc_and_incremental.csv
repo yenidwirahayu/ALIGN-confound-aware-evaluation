@@ -1,0 +1,8 @@
+stream_label,auc,auc_lo,auc_hi,auc_with_duration,delta_auc_over_duration,delta_lo,delta_hi,p_delta
+Duration only (baseline),0.5859,0.5681,0.6022,,,,,
+rPPG proxy (clean),0.5267,0.498,0.555,0.5878,0.0019,-0.0034,0.0076,0.43
+Linguistic rate (clean),0.6729,0.6469,0.7002,0.677,0.0911,0.0667,0.1143,0.0
+Facial/iris landmarks,0.5135,0.4853,0.5468,0.581,-0.0048,-0.0136,0.0036,0.27
+Upper-body pose,0.5064,0.4778,0.5361,0.5811,-0.0048,-0.008,-0.0015,0.006
+Acoustic,0.602,0.5755,0.6291,0.6094,0.0235,0.0028,0.0452,0.028
+Linguistic (NB01 stream),0.6729,0.6454,0.7,0.677,0.0911,0.066,0.115,0.0

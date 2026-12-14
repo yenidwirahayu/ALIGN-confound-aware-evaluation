@@ -1,0 +1,35 @@
+{
+  "title": "ALIGN-confound-aware-evaluation: code and results for 'Does Affective–Physiological Incongruity Add Value? A Confound-Aware Evaluation of Multimodal Testimonial Video Analytics'",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Rahayu, Yeni Dwi",
+      "affiliation": "Universitas Muhammadiyah Jember",
+      "orcid": "0000-0002-2760-9444"
+    }
+  ],
+  "description": "Analysis code, derived rPPG proxy features and result tables for a confound-aware evaluation of affective-physiological incongruity in multimodal testimonial video analytics.",
+  "keywords": [
+    "affective computing",
+    "multimodal video analytics",
+    "remote photoplethysmography",
+    "shortcut learning",
+    "responsible AI",
+    "evaluation methodology",
+    "information systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24387696",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/yenidwirahayu/ALIGN-confound-aware-evaluation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

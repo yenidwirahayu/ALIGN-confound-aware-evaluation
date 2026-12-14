@@ -1,0 +1,6 @@
+model_a,model_b,auc,auc_lo,auc_hi,delta,delta_lo,delta_hi,p_two_sided
+ALIGN,Stacking,0.6698,0.6426,0.6956,0.0039,-0.0012,0.0089,0.144
+ALIGN + dur,Stacking + dur,0.67,0.641,0.6958,-0.003,-0.0072,0.0013,0.19
+Stacking,External only,0.666,0.6401,0.693,0.0004,-0.0043,0.0046,0.846
+Stacking,Text clean only,0.666,0.6392,0.6935,-0.0015,-0.0126,0.0091,0.766
+Stacking + dur,duration_only,0.673,0.6468,0.6981,0.0872,0.0616,0.1114,0.0

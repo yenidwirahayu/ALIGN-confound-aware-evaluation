@@ -1,0 +1,61 @@
+stream,outer_fold,inner_auc,family,max_depth,learning_rate,max_iter,min_samples_leaf,C
+text_clean,0,0.6611,HistGB,2.0,0.1,100.0,10.0,
+text_clean,1,0.6707,HistGB,4.0,0.03,100.0,10.0,
+text_clean,2,0.6651,HistGB,4.0,0.03,100.0,10.0,
+text_clean,3,0.6577,HistGB,4.0,0.03,100.0,10.0,
+text_clean,4,0.6848,HistGB,4.0,0.03,300.0,10.0,
+audio,0,0.6337,LogReg,,,,,10.0
+audio,1,0.6658,LogReg,,,,,0.1
+audio,2,0.6221,HistGB,2.0,0.03,100.0,10.0,
+audio,3,0.6277,LogReg,,,,,0.01
+audio,4,0.6491,LogReg,,,,,1.0
+physio_clean,0,0.5479,HistGB,4.0,0.03,100.0,10.0,
+physio_clean,1,0.5638,LogReg,,,,,1.0
+physio_clean,2,0.5582,LogReg,,,,,1.0
+physio_clean,3,0.5651,LogReg,,,,,10.0
+physio_clean,4,0.5557,LogReg,,,,,10.0
+inc_text_clean,0,0.6616,LogReg,,,,,0.1
+inc_text_clean,1,0.6731,LogReg,,,,,0.1
+inc_text_clean,2,0.6766,LogReg,,,,,0.1
+inc_text_clean,3,0.6638,LogReg,,,,,1.0
+inc_text_clean,4,0.6854,LogReg,,,,,0.1
+inc_audio,0,0.6121,LogReg,,,,,0.01
+inc_audio,1,0.64,LogReg,,,,,0.01
+inc_audio,2,0.627,LogReg,,,,,0.01
+inc_audio,3,0.6187,LogReg,,,,,0.01
+inc_audio,4,0.6185,LogReg,,,,,0.01
+inc_physio_clean,0,0.5789,LogReg,,,,,0.1
+inc_physio_clean,1,0.5887,LogReg,,,,,10.0
+inc_physio_clean,2,0.5793,LogReg,,,,,10.0
+inc_physio_clean,3,0.5805,LogReg,,,,,1.0
+inc_physio_clean,4,0.581,LogReg,,,,,10.0
+meta_Stacking,0,0.6585,LogReg,,,,,0.1
+meta_Stacking,1,0.6827,LogReg,,,,,0.01
+meta_Stacking,2,0.6801,LogReg,,,,,0.1
+meta_Stacking,3,0.6683,LogReg,,,,,0.01
+meta_Stacking,4,0.6884,LogReg,,,,,1.0
+meta_ALIGN,0,0.6594,LogReg,,,,,0.1
+meta_ALIGN,1,0.6831,LogReg,,,,,0.01
+meta_ALIGN,2,0.6842,LogReg,,,,,0.1
+meta_ALIGN,3,0.6677,LogReg,,,,,0.01
+meta_ALIGN,4,0.687,LogReg,,,,,0.01
+meta_External only,0,0.6613,LogReg,,,,,0.01
+meta_External only,1,0.6834,LogReg,,,,,0.01
+meta_External only,2,0.686,LogReg,,,,,0.01
+meta_External only,3,0.6695,LogReg,,,,,0.01
+meta_External only,4,0.6892,LogReg,,,,,10.0
+meta_Text clean only,0,0.6592,LogReg,,,,,10.0
+meta_Text clean only,1,0.6698,LogReg,,,,,10.0
+meta_Text clean only,2,0.6762,LogReg,,,,,10.0
+meta_Text clean only,3,0.6623,LogReg,,,,,10.0
+meta_Text clean only,4,0.6836,LogReg,,,,,10.0
+meta_Stacking + dur,0,0.6598,LogReg,,,,,0.1
+meta_Stacking + dur,1,0.6834,LogReg,,,,,0.01
+meta_Stacking + dur,2,0.6824,LogReg,,,,,0.01
+meta_Stacking + dur,3,0.6695,LogReg,,,,,0.01
+meta_Stacking + dur,4,0.6883,LogReg,,,,,0.01
+meta_ALIGN + dur,0,0.6598,LogReg,,,,,0.1
+meta_ALIGN + dur,1,0.6841,LogReg,,,,,0.01
+meta_ALIGN + dur,2,0.6849,LogReg,,,,,1.0
+meta_ALIGN + dur,3,0.6686,LogReg,,,,,0.01
+meta_ALIGN + dur,4,0.6876,LogReg,,,,,0.01

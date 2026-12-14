@@ -1,0 +1,6 @@
+question,position_truthful,position_deceptive,n_per_condition,median_dur_truthful_s,median_dur_deceptive_s,auc_shorter_is_deceptive
+Retell incident,1,4,196,25.22,20.5,0.575
+Scene atmosphere,2,2,196,10.97,7.52,0.656
+Perpetrator characteristics,3,3,196,13.1,9.77,0.664
+Number of perpetrators,4,1,196,6.63,5.52,0.57
+All,,,784,12.37,9.57,0.586

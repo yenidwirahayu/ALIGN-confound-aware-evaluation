@@ -1,0 +1,14 @@
+feature,spearman_rho_with_duration,univariate_auc,decision
+rppg_nfft,1.0,0.583,excluded (duration proxy)
+rppg_final_strict_frames,1.0,0.587,excluded (duration proxy)
+rppg_snr_proxy,-0.825,0.575,excluded (duration proxy)
+rppg_dominant_frequency_confidence,-0.825,0.575,excluded (duration proxy)
+rppg_signal_range,0.279,0.542,retained in clean set
+rppg_signal_std,0.152,0.529,retained in clean set
+rppg_signal_energy,0.152,0.529,retained in clean set
+mean_hr_proxy,-0.042,0.516,retained in clean set
+rppg_motion_artifact_index,0.006,0.507,retained in clean set
+text_id_word_count_id,0.886,0.629,excluded (duration proxy)
+text_en_word_count_en,0.889,0.634,excluded (duration proxy)
+text_en_complexity_en,0.83,0.625,excluded (duration proxy)
+text_en_lexical_diversity_en,-0.71,0.62,excluded (duration proxy)
