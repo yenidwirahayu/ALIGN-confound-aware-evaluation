@@ -3,7 +3,7 @@
 Code, derived data and result tables for the article submitted to *Information Systems Frontiers*
 (Special Issue: Artificial Intelligence, Affective Computing and Video Analytics for Intelligent Information Systems).
 
-Author: Yeni Dwi Rahayu (Universitas Muhammadiyah Jember) · yenidwirahayu@unmuhjember.ac.id
+Author: Yeni Dwi Rahayu (Universitas Muhammadiyah Jember) · [yenidwirahayu@unmuhjember.ac.id](mailto:yenidwirahayu@unmuhjember.ac.id)
 
 ## What this repository contains
 
@@ -23,10 +23,9 @@ Author: Yeni Dwi Rahayu (Universitas Muhammadiyah Jember) · yenidwirahayu@unmuh
 
 Scripts and notebooks included in this repository:
 
-- `NB00.ipynb`
-- `NB004.ipynb`
-- `NB01.ipynb`
-- `NB02.ipynb`
+* `NB00.ipynb`
+* `NB01.ipynb`
+* `NB02.ipynb`
 
 ## Reproducing
 
